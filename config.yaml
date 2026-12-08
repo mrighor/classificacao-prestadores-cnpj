@@ -1,0 +1,24 @@
+# Parâmetros do pipeline. Mudar aqui, não no código.
+fonte:
+  webdav: "https://arquivos.receitafederal.gov.br/public.php/webdav/"
+  token_publico: "YggdBLfdninEJX9"   # pasta pública de dados abertos do CNPJ
+  snapshot: "2026-11"
+populacao:
+  fonte: "IBGE, tabela 6579 (estimativas de população), variável 9324"
+  ano: 2026
+cidades:   # codigo_ibge: [codigo_receita, nome, uf]
+  "4120903": ["7955", "Quedas do Iguaçu", "PR"]
+  "4107207": ["7541", "Dois Vizinhos", "PR"]
+  "4108403": ["7565", "Francisco Beltrão", "PR"]
+  "4104808": ["7493", "Cascavel", "PR"]
+  "4204202": ["8081", "Chapecó", "SC"]
+  "4208302": ["8163", "Itapema", "SC"]
+ufs_treino: ["PR", "SC"]
+situacao_ativa: "02"
+amostra:
+  tamanho: 150
+  semente: 42
+bootstrap:
+  reamostragens: 1000
+  semente: 42
+meta_saveme_prestadores_por_cidade: [10, 15]

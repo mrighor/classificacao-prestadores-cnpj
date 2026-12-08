@@ -1,0 +1,235 @@
+modelo,municipio,categoria,prestadores,por_10mil_hab
+M0,Cascavel,mecanica,918,24.68
+M0,Cascavel,funilaria_pintura,297,7.98
+M0,Cascavel,auto_eletrica,178,4.78
+M0,Cascavel,alinhamento_balanceamento,22,0.59
+M0,Cascavel,borracharia,156,4.19
+M0,Cascavel,guincho,114,3.06
+M0,Cascavel,eletricista,1020,27.42
+M0,Cascavel,encanador,204,5.48
+M0,Cascavel,ar_condicionado,285,7.66
+M0,Cascavel,pedreiro,1537,41.31
+M0,Cascavel,pintor,853,22.93
+M0,Cascavel,chaveiro,56,1.51
+M0,Cascavel,marido_aluguel,0,0.0
+M0,Chapecó,mecanica,821,28.39
+M0,Chapecó,funilaria_pintura,294,10.17
+M0,Chapecó,auto_eletrica,106,3.67
+M0,Chapecó,alinhamento_balanceamento,24,0.83
+M0,Chapecó,borracharia,94,3.25
+M0,Chapecó,guincho,70,2.42
+M0,Chapecó,eletricista,864,29.88
+M0,Chapecó,encanador,161,5.57
+M0,Chapecó,ar_condicionado,184,6.36
+M0,Chapecó,pedreiro,1571,54.33
+M0,Chapecó,pintor,650,22.48
+M0,Chapecó,chaveiro,23,0.8
+M0,Chapecó,marido_aluguel,0,0.0
+M0,Dois Vizinhos,mecanica,97,20.16
+M0,Dois Vizinhos,funilaria_pintura,59,12.26
+M0,Dois Vizinhos,auto_eletrica,9,1.87
+M0,Dois Vizinhos,alinhamento_balanceamento,0,0.0
+M0,Dois Vizinhos,borracharia,13,2.7
+M0,Dois Vizinhos,guincho,10,2.08
+M0,Dois Vizinhos,eletricista,134,27.84
+M0,Dois Vizinhos,encanador,16,3.32
+M0,Dois Vizinhos,ar_condicionado,23,4.78
+M0,Dois Vizinhos,pedreiro,293,60.88
+M0,Dois Vizinhos,pintor,98,20.36
+M0,Dois Vizinhos,chaveiro,5,1.04
+M0,Dois Vizinhos,marido_aluguel,0,0.0
+M0,Francisco Beltrão,mecanica,213,20.59
+M0,Francisco Beltrão,funilaria_pintura,101,9.77
+M0,Francisco Beltrão,auto_eletrica,35,3.38
+M0,Francisco Beltrão,alinhamento_balanceamento,3,0.29
+M0,Francisco Beltrão,borracharia,25,2.42
+M0,Francisco Beltrão,guincho,17,1.64
+M0,Francisco Beltrão,eletricista,257,24.85
+M0,Francisco Beltrão,encanador,39,3.77
+M0,Francisco Beltrão,ar_condicionado,74,7.16
+M0,Francisco Beltrão,pedreiro,615,59.46
+M0,Francisco Beltrão,pintor,210,20.3
+M0,Francisco Beltrão,chaveiro,7,0.68
+M0,Francisco Beltrão,marido_aluguel,0,0.0
+M0,Itapema,mecanica,160,18.01
+M0,Itapema,funilaria_pintura,44,4.95
+M0,Itapema,auto_eletrica,15,1.69
+M0,Itapema,alinhamento_balanceamento,2,0.23
+M0,Itapema,borracharia,22,2.48
+M0,Itapema,guincho,17,1.91
+M0,Itapema,eletricista,486,54.7
+M0,Itapema,encanador,110,12.38
+M0,Itapema,ar_condicionado,157,17.67
+M0,Itapema,pedreiro,683,76.88
+M0,Itapema,pintor,451,50.76
+M0,Itapema,chaveiro,16,1.8
+M0,Itapema,marido_aluguel,0,0.0
+M0,Quedas do Iguaçu,mecanica,55,17.5
+M0,Quedas do Iguaçu,funilaria_pintura,36,11.45
+M0,Quedas do Iguaçu,auto_eletrica,6,1.91
+M0,Quedas do Iguaçu,alinhamento_balanceamento,0,0.0
+M0,Quedas do Iguaçu,borracharia,8,2.55
+M0,Quedas do Iguaçu,guincho,3,0.95
+M0,Quedas do Iguaçu,eletricista,36,11.45
+M0,Quedas do Iguaçu,encanador,2,0.64
+M0,Quedas do Iguaçu,ar_condicionado,13,4.14
+M0,Quedas do Iguaçu,pedreiro,113,35.95
+M0,Quedas do Iguaçu,pintor,30,9.54
+M0,Quedas do Iguaçu,chaveiro,0,0.0
+M0,Quedas do Iguaçu,marido_aluguel,0,0.0
+M1,Cascavel,mecanica,1581,42.5
+M1,Cascavel,funilaria_pintura,428,11.5
+M1,Cascavel,auto_eletrica,307,8.25
+M1,Cascavel,alinhamento_balanceamento,50,1.34
+M1,Cascavel,borracharia,241,6.48
+M1,Cascavel,guincho,236,6.34
+M1,Cascavel,eletricista,2715,72.98
+M1,Cascavel,encanador,406,10.91
+M1,Cascavel,ar_condicionado,447,12.02
+M1,Cascavel,pedreiro,1941,52.17
+M1,Cascavel,pintor,1293,34.76
+M1,Cascavel,chaveiro,82,2.2
+M1,Cascavel,marido_aluguel,0,0.0
+M1,Chapecó,mecanica,1265,43.75
+M1,Chapecó,funilaria_pintura,382,13.21
+M1,Chapecó,auto_eletrica,186,6.43
+M1,Chapecó,alinhamento_balanceamento,51,1.76
+M1,Chapecó,borracharia,132,4.56
+M1,Chapecó,guincho,132,4.56
+M1,Chapecó,eletricista,1836,63.49
+M1,Chapecó,encanador,344,11.9
+M1,Chapecó,ar_condicionado,325,11.24
+M1,Chapecó,pedreiro,2058,71.17
+M1,Chapecó,pintor,995,34.41
+M1,Chapecó,chaveiro,36,1.24
+M1,Chapecó,marido_aluguel,1,0.03
+M1,Dois Vizinhos,mecanica,203,42.18
+M1,Dois Vizinhos,funilaria_pintura,78,16.21
+M1,Dois Vizinhos,auto_eletrica,26,5.4
+M1,Dois Vizinhos,alinhamento_balanceamento,2,0.42
+M1,Dois Vizinhos,borracharia,22,4.57
+M1,Dois Vizinhos,guincho,24,4.99
+M1,Dois Vizinhos,eletricista,331,68.78
+M1,Dois Vizinhos,encanador,39,8.1
+M1,Dois Vizinhos,ar_condicionado,46,9.56
+M1,Dois Vizinhos,pedreiro,343,71.27
+M1,Dois Vizinhos,pintor,143,29.71
+M1,Dois Vizinhos,chaveiro,7,1.45
+M1,Dois Vizinhos,marido_aluguel,0,0.0
+M1,Francisco Beltrão,mecanica,353,34.13
+M1,Francisco Beltrão,funilaria_pintura,131,12.67
+M1,Francisco Beltrão,auto_eletrica,73,7.06
+M1,Francisco Beltrão,alinhamento_balanceamento,14,1.35
+M1,Francisco Beltrão,borracharia,50,4.83
+M1,Francisco Beltrão,guincho,47,4.54
+M1,Francisco Beltrão,eletricista,559,54.05
+M1,Francisco Beltrão,encanador,89,8.61
+M1,Francisco Beltrão,ar_condicionado,105,10.15
+M1,Francisco Beltrão,pedreiro,747,72.23
+M1,Francisco Beltrão,pintor,320,30.94
+M1,Francisco Beltrão,chaveiro,12,1.16
+M1,Francisco Beltrão,marido_aluguel,0,0.0
+M1,Itapema,mecanica,234,26.34
+M1,Itapema,funilaria_pintura,63,7.09
+M1,Itapema,auto_eletrica,32,3.6
+M1,Itapema,alinhamento_balanceamento,4,0.45
+M1,Itapema,borracharia,41,4.61
+M1,Itapema,guincho,40,4.5
+M1,Itapema,eletricista,934,105.13
+M1,Itapema,encanador,179,20.15
+M1,Itapema,ar_condicionado,207,23.3
+M1,Itapema,pedreiro,881,99.16
+M1,Itapema,pintor,612,68.89
+M1,Itapema,chaveiro,32,3.6
+M1,Itapema,marido_aluguel,0,0.0
+M1,Quedas do Iguaçu,mecanica,107,34.04
+M1,Quedas do Iguaçu,funilaria_pintura,47,14.95
+M1,Quedas do Iguaçu,auto_eletrica,15,4.77
+M1,Quedas do Iguaçu,alinhamento_balanceamento,6,1.91
+M1,Quedas do Iguaçu,borracharia,16,5.09
+M1,Quedas do Iguaçu,guincho,11,3.5
+M1,Quedas do Iguaçu,eletricista,115,36.59
+M1,Quedas do Iguaçu,encanador,8,2.55
+M1,Quedas do Iguaçu,ar_condicionado,27,8.59
+M1,Quedas do Iguaçu,pedreiro,135,42.95
+M1,Quedas do Iguaçu,pintor,56,17.82
+M1,Quedas do Iguaçu,chaveiro,3,0.95
+M1,Quedas do Iguaçu,marido_aluguel,1,0.32
+M1B,Cascavel,mecanica,1034,27.79
+M1B,Cascavel,funilaria_pintura,326,8.76
+M1B,Cascavel,auto_eletrica,198,5.32
+M1B,Cascavel,alinhamento_balanceamento,22,0.59
+M1B,Cascavel,borracharia,169,4.54
+M1B,Cascavel,guincho,125,3.36
+M1B,Cascavel,eletricista,1040,27.96
+M1B,Cascavel,encanador,210,5.64
+M1B,Cascavel,ar_condicionado,328,8.82
+M1B,Cascavel,pedreiro,1538,41.34
+M1B,Cascavel,pintor,865,23.25
+M1B,Cascavel,chaveiro,67,1.8
+M1B,Cascavel,marido_aluguel,0,0.0
+M1B,Chapecó,mecanica,886,30.64
+M1B,Chapecó,funilaria_pintura,304,10.51
+M1B,Chapecó,auto_eletrica,119,4.12
+M1B,Chapecó,alinhamento_balanceamento,26,0.9
+M1B,Chapecó,borracharia,98,3.39
+M1B,Chapecó,guincho,75,2.59
+M1B,Chapecó,eletricista,879,30.4
+M1B,Chapecó,encanador,164,5.67
+M1B,Chapecó,ar_condicionado,225,7.78
+M1B,Chapecó,pedreiro,1570,54.29
+M1B,Chapecó,pintor,661,22.86
+M1B,Chapecó,chaveiro,24,0.83
+M1B,Chapecó,marido_aluguel,1,0.03
+M1B,Dois Vizinhos,mecanica,130,27.01
+M1B,Dois Vizinhos,funilaria_pintura,63,13.09
+M1B,Dois Vizinhos,auto_eletrica,17,3.53
+M1B,Dois Vizinhos,alinhamento_balanceamento,0,0.0
+M1B,Dois Vizinhos,borracharia,15,3.12
+M1B,Dois Vizinhos,guincho,11,2.29
+M1B,Dois Vizinhos,eletricista,137,28.47
+M1B,Dois Vizinhos,encanador,17,3.53
+M1B,Dois Vizinhos,ar_condicionado,29,6.03
+M1B,Dois Vizinhos,pedreiro,293,60.88
+M1B,Dois Vizinhos,pintor,99,20.57
+M1B,Dois Vizinhos,chaveiro,7,1.45
+M1B,Dois Vizinhos,marido_aluguel,0,0.0
+M1B,Francisco Beltrão,mecanica,242,23.4
+M1B,Francisco Beltrão,funilaria_pintura,109,10.54
+M1B,Francisco Beltrão,auto_eletrica,45,4.35
+M1B,Francisco Beltrão,alinhamento_balanceamento,3,0.29
+M1B,Francisco Beltrão,borracharia,27,2.61
+M1B,Francisco Beltrão,guincho,24,2.32
+M1B,Francisco Beltrão,eletricista,258,24.95
+M1B,Francisco Beltrão,encanador,40,3.87
+M1B,Francisco Beltrão,ar_condicionado,81,7.83
+M1B,Francisco Beltrão,pedreiro,615,59.46
+M1B,Francisco Beltrão,pintor,211,20.4
+M1B,Francisco Beltrão,chaveiro,10,0.97
+M1B,Francisco Beltrão,marido_aluguel,0,0.0
+M1B,Itapema,mecanica,177,19.92
+M1B,Itapema,funilaria_pintura,45,5.07
+M1B,Itapema,auto_eletrica,15,1.69
+M1B,Itapema,alinhamento_balanceamento,2,0.23
+M1B,Itapema,borracharia,25,2.81
+M1B,Itapema,guincho,19,2.14
+M1B,Itapema,eletricista,488,54.93
+M1B,Itapema,encanador,113,12.72
+M1B,Itapema,ar_condicionado,167,18.8
+M1B,Itapema,pedreiro,683,76.88
+M1B,Itapema,pintor,456,51.33
+M1B,Itapema,chaveiro,24,2.7
+M1B,Itapema,marido_aluguel,0,0.0
+M1B,Quedas do Iguaçu,mecanica,74,23.54
+M1B,Quedas do Iguaçu,funilaria_pintura,36,11.45
+M1B,Quedas do Iguaçu,auto_eletrica,8,2.55
+M1B,Quedas do Iguaçu,alinhamento_balanceamento,0,0.0
+M1B,Quedas do Iguaçu,borracharia,10,3.18
+M1B,Quedas do Iguaçu,guincho,4,1.27
+M1B,Quedas do Iguaçu,eletricista,37,11.77
+M1B,Quedas do Iguaçu,encanador,2,0.64
+M1B,Quedas do Iguaçu,ar_condicionado,16,5.09
+M1B,Quedas do Iguaçu,pedreiro,113,35.95
+M1B,Quedas do Iguaçu,pintor,30,9.54
+M1B,Quedas do Iguaçu,chaveiro,0,0.0
+M1B,Quedas do Iguaçu,marido_aluguel,1,0.32

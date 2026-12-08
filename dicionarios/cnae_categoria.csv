@@ -1,0 +1,19 @@
+cnae,descricao,categoria,tipo
+4520001,Manutenção e reparação mecânica de veículos automotores,mecanica,direto
+4520002,Lanternagem ou funilaria e pintura de veículos automotores,funilaria_pintura,direto
+4520003,Manutenção e reparação elétrica de veículos automotores,auto_eletrica,direto
+4520004,Alinhamento e balanceamento de veículos automotores,alinhamento_balanceamento,direto
+4520006,Borracharia para veículos automotores,borracharia,direto
+5229002,Reboque de veículos,guincho,direto
+4321500,Instalação e manutenção elétrica,eletricista,direto
+4322301,Instalações hidráulicas sanitárias e de gás,encanador,direto
+4322302,Instalação e manutenção de ar condicionado ventilação e refrigeração,ar_condicionado,direto
+4399103,Obras de alvenaria,pedreiro,direto
+4330404,Pintura de edifícios em geral,pintor,direto
+9529102,Chaveiros,chaveiro,direto
+4330499,Outras obras de acabamento da construção,marido_aluguel,candidato
+4399199,Serviços especializados para construção não especificados,marido_aluguel,candidato
+4330402,Instalação de portas janelas tetos divisórias e armários,marido_aluguel,candidato
+4520007,Instalação e manutenção de acessórios para veículos,outro,contexto
+4520008,Capotaria,outro,contexto
+3702900,Atividades relacionadas a esgoto exceto gestão de redes (desentupidora),outro,contexto

@@ -1,0 +1,79 @@
+categoria,termo,prioridade
+guincho,GUINCHO,1
+guincho,GUINCHOS,1
+guincho,REBOQUE,1
+guincho,REBOQUES,1
+guincho,AUTO SOCORRO,1
+guincho,AUTOSOCORRO,1
+guincho,SOCORRO AUTOMOTIVO,1
+guincho,SOCORRO 24,1
+guincho,RESGATE VEICULAR,1
+borracharia,BORRACHARIA,1
+borracharia,BORRACHEIRO,1
+borracharia,BORRACHARIAS,1
+alinhamento_balanceamento,ALINHAMENTO,1
+alinhamento_balanceamento,BALANCEAMENTO,1
+alinhamento_balanceamento,GEOMETRIA,1
+auto_eletrica,AUTO ELETRICA,1
+auto_eletrica,AUTOELETRICA,1
+auto_eletrica,ELETRICA AUTOMOTIVA,1
+auto_eletrica,ELETRICA DE AUTOS,1
+auto_eletrica,AUTO ELETRICO,1
+funilaria_pintura,FUNILARIA,1
+funilaria_pintura,LANTERNAGEM,1
+funilaria_pintura,CHAPEACAO,1
+funilaria_pintura,CHAPEACOES,1
+funilaria_pintura,LATARIA,1
+funilaria_pintura,MARTELINHO,1
+funilaria_pintura,PINTURA AUTOMOTIVA,1
+funilaria_pintura,PINTURAS AUTOMOTIVAS,1
+chaveiro,CHAVEIRO,1
+chaveiro,CHAVEIROS,1
+chaveiro,CHAVES,2
+chaveiro,FECHADURAS,2
+ar_condicionado,AR CONDICIONADO,1
+ar_condicionado,AR CONDICIONADOS,1
+ar_condicionado,REFRIGERACAO,1
+ar_condicionado,CLIMATIZACAO,1
+ar_condicionado,CLIMATIZADORES,2
+ar_condicionado,SPLIT,2
+marido_aluguel,MARIDO DE ALUGUEL,1
+marido_aluguel,MARIDO ALUGUEL,1
+marido_aluguel,FAZ TUDO,1
+marido_aluguel,FAZTUDO,1
+marido_aluguel,PEQUENOS REPAROS,1
+marido_aluguel,REPAROS RESIDENCIAIS,1
+marido_aluguel,MANUTENCAO RESIDENCIAL,1
+marido_aluguel,MANUTENCOES RESIDENCIAIS,1
+marido_aluguel,HANDYMAN,1
+marido_aluguel,REPAROS EM GERAL,1
+encanador,ENCANADOR,1
+encanador,ENCANAMENTO,1
+encanador,ENCANAMENTOS,1
+encanador,BOMBEIRO HIDRAULICO,1
+encanador,HIDRAULICA,2
+encanador,HIDRAULICO,2
+encanador,INSTALACOES HIDRAULICAS,1
+eletricista,ELETRICISTA,1
+eletricista,ELETRICISTAS,1
+eletricista,INSTALACOES ELETRICAS,1
+eletricista,ELETRICA RESIDENCIAL,1
+eletricista,ELETRICA PREDIAL,1
+eletricista,ELETRICA,3
+pintor,PINTOR,1
+pintor,PINTORES,1
+pintor,PINTURAS,2
+pintor,PINTURA,2
+pedreiro,PEDREIRO,1
+pedreiro,ALVENARIA,1
+pedreiro,ALVENARIAS,1
+mecanica,MECANICA,2
+mecanica,MECANICO,2
+mecanica,MECANICOS,2
+mecanica,OFICINA,2
+mecanica,AUTO CENTER,2
+mecanica,AUTOCENTER,2
+mecanica,AUTO MECANICA,1
+mecanica,AUTOMECANICA,1
+mecanica,RETIFICA,2
+mecanica,DIESEL,3
